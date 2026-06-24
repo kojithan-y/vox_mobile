@@ -2,15 +2,19 @@
 
 # dependencies
 node_modules/
+frontend/node_modules/
+backend/node_modules/
 
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# Expo (frontend)
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+frontend/expo-env.d.ts
 
-# Native
-.kotlin/
+# Native (frontend)
+frontend/.kotlin/
+frontend/ios/
+frontend/android/
 *.orig.*
 *.jks
 *.p8
@@ -19,7 +23,7 @@ expo-env.d.ts
 *.mobileprovision
 
 # Metro
-.metro-health-check*
+frontend/.metro-health-check*
 
 # debug
 npm-debug.*
@@ -31,13 +35,14 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+frontend/.env
+frontend/.env*.local
+backend/.env
+backend/service-account.json
 
 # typescript
 *.tsbuildinfo
 
 example
-
-# generated native folders
-/ios
-/android
